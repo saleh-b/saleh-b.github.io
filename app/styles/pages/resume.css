@@ -1,0 +1,184 @@
+/* ========================================
+   RESUME PAGE STYLES
+   ======================================== */
+
+/* Every section opens with the shared header in components/section-header.css,
+   and the gap on `.resume-content` is the only space between sections. */
+
+/* Certifications hang on the same gutter as the experience spine and the skill
+   groups: the date in it, the certificate beside it. */
+.cert-list,
+.language-list {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cert,
+.language {
+  display: grid;
+  grid-template-columns: var(--resume-gutter) minmax(0, 1fr);
+  column-gap: var(--resume-gap);
+  align-items: baseline;
+}
+
+.language-list {
+  gap: 0.5rem;
+}
+
+.language dt {
+  font-family: var(--font-display);
+  font-size: var(--text-ui);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-fg-light);
+}
+
+.language dd {
+  margin: 0;
+}
+
+.cert-date {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-fg-light);
+}
+
+.cert-body {
+  max-width: var(--measure-read);
+}
+
+.cert-title {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-snug);
+}
+
+.cert-issuer,
+.cert-detail {
+  margin: 0.25rem 0 0;
+  font-size: var(--text-sm);
+}
+
+.cert-detail {
+  color: var(--color-fg-light);
+}
+
+.cert-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin: 0.25rem 0 0;
+  font-family: var(--font-display);
+  font-size: var(--text-ui);
+}
+
+.cert-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 2rem;
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+}
+
+@media screen and (max-width: 760px) {
+  .cert,
+  .language {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.25rem;
+  }
+}
+
+/* A sentence that belongs to a section rather than to an entry in it, such as
+   the key under Skills. Supporting copy, so the reading face on a bounded
+   measure, a tone back from the entries. */
+.resume-note {
+  max-width: 53ch;
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: 1.5;
+  color: var(--color-fg-light);
+}
+
+/* On paper the page is set in points, and this would otherwise print larger
+   than the summaries above it. */
+@media print {
+  .resume-note {
+    font-size: 10pt;
+  }
+}
+
+/* Resume page specific */
+.resume-header {
+  margin-bottom: 2rem;
+}
+
+/* The title and the chips keep the same bottom margin, so the summary sits
+   where it did whether the chips share the title's baseline or wrap under it. */
+.resume-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 1rem;
+}
+
+.resume-header-row > * {
+  margin-bottom: 1.25rem;
+}
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.resume-print-name {
+  display: none;
+}
+
+/* Printing takes a script, so the button waits for the bootstrap's mark, as
+   the theme toggle does. */
+:root:not([data-theme-choice]) .resume-print-button {
+  display: none;
+}
+
+.resume-summary {
+  font-size: var(--text-md);
+  line-height: var(--leading-snug);
+  color: var(--color-fg);
+  max-width: 62ch;
+  margin: 0;
+}
+
+.resume-nav {
+  margin: var(--spacing-8) 0 var(--spacing-4);
+}
+
+.resume-content {
+  /* The dated gutter, and the gap the spine runs down. Experience entries in
+     cards.css and skills rows in tags.css both read this pair, so the two
+     sections cannot drift onto different rails. */
+  --resume-gutter: 11rem;
+  --resume-gap: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding-top: 2.5rem;
+}
+
+.resume-section {
+  scroll-margin-top: calc(var(--header-height) + var(--spacing-24));
+}
+
+/* Printed resumes need contact details, which live in the footer on screen.
+   Shown only by print.css. */
+.resume-print-contact {
+  display: none;
+}

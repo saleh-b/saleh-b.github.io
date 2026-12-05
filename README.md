@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Saleh Balakishiyev: Portfolio
 
-## Getting Started
+[![CI](https://github.com/saleh-b/saleh-b.github.io/actions/workflows/node.js.yml/badge.svg?branch=main)](https://github.com/saleh-b/saleh-b.github.io/actions/workflows/node.js.yml)
 
-First, run the development server:
+Source of [saleh-b.github.io](https://saleh-b.github.io/): a portfolio and
+résumé built with Next.js, React, TypeScript and Tailwind CSS, published as
+static files on GitHub Pages.
+
+## Run it
+
+You need Node.js 22.22 or newer (24.15 or newer on the 24 line).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm ci
+npm run dev     # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Edit the content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| What                              | Where                                  |
+| --------------------------------- | -------------------------------------- |
+| Name, role, city, email, phone    | `src/data/profile.json`                |
+| Social links                      | `src/data/contact.ts`                  |
+| Homepage introduction             | `src/components/Template/Hero.tsx`     |
+| About page                        | `src/data/about.ts`                    |
+| Work history                      | `src/data/resume/work.ts`              |
+| Skills, certifications, languages | `src/data/resume/`                     |
+| Résumé summary                    | `app/resume/page.tsx`                  |
+| Projects                          | `src/data/projects.ts`                 |
+| Downloadable CV                   | `public/Saleh-Balakishiyev-Resume.pdf` |
+| Certificate files                 | `public/certificates/`                 |
+| Photo                             | `public/images/me.jpg`                 |
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+After changing your name, role, city or the colours, run `npm run icons` and
+`npm run og`, then commit the files they write. CI fails when those images are
+out of date.
 
-## Learn More
+## Check and deploy
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run format
+npm run lint
+npm run type-check
+npm test
+npm run build
+npm run verify-export
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+A push to `main` builds, checks and deploys the site through
+[GitHub Actions](.github/workflows/node.js.yml).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+Everything in this repository is public, including its history. Do not commit
+files with personal details you would not publish.
 
-## Deploy on Vercel
+## Credits and license
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Based on [mldangelo/personal-site](https://github.com/mldangelo/personal-site),
+used under the [MIT License](LICENSE).

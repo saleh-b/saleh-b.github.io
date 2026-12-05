@@ -1,0 +1,77 @@
+/* ========================================
+   CONTACT PAGE
+   ======================================== */
+
+/* The address's font is set here, not on the link, so the container query
+   below measures in the address's own characters. */
+.contact-email-container {
+  container: contact-email / inline-size;
+  margin: 1.5rem 0 1rem;
+  font-family: var(--font-mono);
+  font-size: clamp(var(--text-xl), 4vw, var(--text-3xl));
+}
+
+/* The address is the page's one instruction, so it is set as a
+   readout in mono rather than dressed up as a tinted button. */
+.contact-email-link {
+  display: inline-grid;
+  grid-template-columns: minmax(0, max-content) max-content;
+  align-items: baseline;
+  max-width: 100%;
+  padding: 0.875rem 0;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--tracking-tight);
+  line-height: var(--leading-tight);
+  color: var(--color-fg-bold);
+  border-bottom: var(--rule-strong) solid var(--color-accent);
+  transition:
+    color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out);
+}
+
+.contact-email-link:hover {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent-hover);
+}
+
+.contact-email-prefix {
+  overflow-wrap: anywhere;
+  color: var(--color-accent);
+}
+
+.contact-email-domain {
+  white-space: nowrap;
+  color: var(--color-fg-bold);
+}
+
+/* Where the whole address is wider than its column, it stacks: the name on one
+   row and the domain under it, breaking only before a dot. The query measures
+   the container against the address's 23 characters. Another address needs its
+   own length here. */
+@container contact-email (width < 23ch) {
+  .contact-email-link {
+    grid-template-columns: minmax(0, max-content);
+    font-size: var(--text-md);
+  }
+
+  .contact-email-domain {
+    white-space: normal;
+  }
+}
+
+.contact-hint {
+  margin: 0 0 1.5rem;
+  color: var(--color-fg-light);
+}
+
+@media (max-width: 735px) {
+  .contact-email-link {
+    padding: 0.625rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-email-container {
+    font-size: var(--text-lg);
+  }
+}

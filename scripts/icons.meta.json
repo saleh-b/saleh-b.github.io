@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "accent": "#36559a",
+    "onAccent": "#ffffff",
+    "backgroundLight": "#f6f3ed",
+    "monogram": "SB",
+    "name": "Saleh Balakishiyev",
+    "font": {
+      "name": "Display",
+      "family": "Inter",
+      "weight": 500,
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63"
+    },
+    "renderer": [
+      {
+        "name": "next",
+        "version": "16.4.6",
+        "integrity": "sha512-QZJiYhaZLJMo2KpkQGQIwvmd79WVsAWeYIU554a8d7zArS3si/IRy3lBNV/rtYhE70oLwdLYhPAXLPx8HwcwtA=="
+      },
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "integrity": "sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw=="
+      },
+      {
+        "name": "sharp",
+        "version": "0.35.5",
+        "integrity": "sha512-Ywn4OnzGukp7CDMrp08RQ50YKmuwG47brZgIVPTvBaaAfQlRlygrRqSrxdCiL9M+LlzLBiJ68IR1QqvzHyjC7g=="
+      }
+    ]
+  },
+  "generatorDigest": "5cb219ce507101bd3913693eaf9e716e1c288e896eb75cc50877d39511d6fb72",
+  "files": {
+    "app/favicon.ico": "d7d21db5bbc747c0f45a8573b04f96409d32a3d2d9ee1cfe65a18f6d51602173",
+    "app/icon.png": "120cc3b7b665d490acbfa58c979e3ecfeebbce274e24a9b6e0f95d71fd011337",
+    "app/apple-icon.png": "fc88397b49cad179fca2ab8d228751917fd01714dc11baa6b9482aed89baa194",
+    "public/images/icons/icon-192.png": "ec033ac6e7c39d9a5e2d9aad8f5969d4796e3e9cde6c24ac12ee65e44c958642",
+    "public/images/icons/icon-512.png": "e7d2efbd9562e1884cd7ab13420986ab346c2e4d16c2fbfb02c7c5f110838245",
+    "public/images/icons/icon-maskable-512.png": "0b0557c785fecfdaacb68e91adcc5b4a2a77c3d10b8aa91898b7515d92fb9c07",
+    "app/manifest.json": "0543fcf6162c5bec087574208bb2ff0da230a1e211376692c3c49e8522be3d90"
+  }
+}
