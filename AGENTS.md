@@ -25,8 +25,6 @@ Rules for AI coding agents working on this site. `CLAUDE.md` imports this file.
 - Styles are plain CSS in `app/styles/`, with colours from the tokens. Tailwind
   supplies only the reset and the tokens; utility classes are not generated.
 - A route in `src/data/routes.ts` needs an entry in `app/llms.txt/route.ts`.
-- The contact page's email layout is measured against the address length, in
-  `app/styles/pages/contact.css`.
 - `npm run measure-export` compares `out/` with `scripts/budget.json`. Raise a
   limit only on purpose.
 - On Windows a few tests that create symlinks or read fixture paths fail; CI

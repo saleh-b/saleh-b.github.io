@@ -78,8 +78,7 @@ const work: Position[] = [
       },
       {
         name: 'VECRIS',
-        description:
-          'Scholarly research platform for Islamic historical texts.',
+        description: 'Scholarly research platform for historical texts.',
         highlights: [
           'Lead contributor (~2/3 of commits) to the NestJS 11 / Prisma / PostgreSQL backend: a system of record with an audit trail, so every accepted scholarly claim can be traced to who decided it, when, and on what evidence.',
           'Built GitLab CI with unit and Testcontainers integration tests, an 80% coverage gate, and security checks: gitleaks secret scanning, Trivy dependency and container scanning, Semgrep static analysis (SAST) and OWASP ZAP dynamic scanning (DAST). Wrote Kubernetes jobs for database migrations and seeding.',
@@ -91,6 +90,7 @@ const work: Position[] = [
   {
     name: 'Cheweek LLC',
     position: 'Frontend Web Developer',
+    url: 'https://cheweek.az',
     startDate: '2021-07-01',
     endDate: '2023-07-01',
     highlights: [

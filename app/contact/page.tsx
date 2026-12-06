@@ -19,8 +19,9 @@ export default function ContactPage() {
     <PageWrapper footer="links">
       <section className="contact-page">
         <h1 className="page-title">Get in touch</h1>
-        <EmailLink />
         <p className="contact-hint page-prose">
+          Email: <EmailLink />
+          <br />
           Phone: <a href={PHONE_HREF}>{profile.phone}</a>
           <br />
           Based in {profile.currentCity}.
