@@ -103,6 +103,17 @@ const data: Project[] = [
     ],
     status: 'shipped',
   },
+  {
+    title: 'Cheweek ERP',
+    subtitle: 'Frontend developer · Cheweek',
+    link: 'https://cheweek.az/',
+    sourceWork: 'Cheweek LLC',
+    date: '2021-07-01',
+    endDate: '2023-07-01',
+    desc: 'ERP web product with a live site at cheweek.az. Built responsive web, tablet and mobile interfaces from Figma designs, and led UI projects that improved usability for customers.',
+    tech: ['React', 'Next.js', 'SASS', 'LESS'],
+    status: 'shipped',
+  },
 ];
 
 export default data;
